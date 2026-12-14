@@ -6,3 +6,7 @@ npm-debug.log*
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Repowise index (only the decisions file is meant to be committed)
+/.repowise/*
+!/.repowise/decisions.yaml
